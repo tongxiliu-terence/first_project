@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python3 *)",
+      "Bash(curl -s ifconfig.me)",
+      "Bash(wget -qO- ifconfig.me)",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Read(//root/.ssh/**)",
+      "Bash(gh auth *)",
+      "Bash(ssh-keygen -t ed25519 -C \"418097860@qq.com\" -N \"\" -f ~/.ssh/id_ed25519)",
+      "Bash(ssh-keyscan github.com)",
+      "Bash(ssh -T git@github.com)"
+    ]
+  }
+}
